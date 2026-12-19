@@ -37,7 +37,7 @@ python -m unittest discover -s tests -v
 
 ## Live Showcase & Licensing
 
-- **Empirical Lab Portal & 4K Benchmarks**: https://physmat-lab.github.io/
+- **Empirical Lab Portal & 4K Benchmarks**: https://physmatlab.com/
 - **Commercial Licensing & Custom GPU / Optics / AI Optimization**: `fanmo2004@outlook.com`
 
 ## License
