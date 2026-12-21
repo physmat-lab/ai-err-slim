@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-err-slim"
-version = "0.1.0"
+version = "0.1.1"
 description = "Zero-dependency compiler and traceback log compressor for AI coding workflows"
 readme = "README.md"
 license = {text = "MIT"}

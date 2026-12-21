@@ -1,0 +1,2 @@
+[console_scripts]
+ai-err-slim = ai_err_slim.cli:main

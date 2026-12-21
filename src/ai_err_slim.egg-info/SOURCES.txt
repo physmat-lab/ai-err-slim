@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/ai_err_slim/__init__.py
+src/ai_err_slim/cli.py
+src/ai_err_slim/core.py
+src/ai_err_slim.egg-info/PKG-INFO
+src/ai_err_slim.egg-info/SOURCES.txt
+src/ai_err_slim.egg-info/dependency_links.txt
+src/ai_err_slim.egg-info/entry_points.txt
+src/ai_err_slim.egg-info/top_level.txt
+tests/test_core.py
